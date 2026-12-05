@@ -1,0 +1,123 @@
+model,maker,type,unit,setting,platform,credits_per_output,plan,plan_price_monthly_usd,plan_price_yearly_per_month_usd,plan_credits,usd_per_output_monthly,usd_per_output_yearly,source_url,checked
+Kling 4.0,Kuaishou,video,10-second clip,720p,Figma Weave,110,$45 plan,45,,4000,1.2375,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,Higgsfield,25,Plus,59,30,1200,1.2292,0.625,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,Higgsfield,37.5,Plus,59,30,1200,1.8438,0.9375,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,ImagineArt,943,Ultimate,55,,16000,3.2416,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,ImagineArt,1415,Ultimate,55,,16000,4.8641,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,Kling AI,100,Pro,32.56,,3000,1.0853,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,Kling AI,150,Pro,32.56,,3000,1.628,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,Krea,1163,Pro,42,,20000,2.4423,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,Krea,1741,Pro,42,,20000,3.6561,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,OpenArt,1200,Starter,14,,4000,4.2,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,OpenArt,1800,Starter,14,,4000,6.3,,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,720p,Runway,157,Pro,35,28,2250,2.4422,1.9538,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Kling 4.0,Kuaishou,video,10-second clip,1080p,Runway,236,Pro,35,28,2250,3.6711,2.9369,https://thespinozajournal.com/ai-price-index/kling-4-0,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,Dreamina,360,Standard,36,,3885,3.3359,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,Dreamina,170,Standard,36,,3885,1.5753,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,Dreamina,910,Standard,36,,3885,8.4324,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,Dreamina,1450,Standard,36,,3885,13.4363,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,Figma Weave,170,$45 plan,45,,4000,1.9125,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,Figma Weave,360,$45 plan,45,,4000,4.05,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,Figma Weave,870,$45 plan,45,,4000,9.7875,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,Figma Weave,1360,$45 plan,45,,4000,15.3,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,Higgsfield,70,Plus,59,30,1200,3.4417,1.75,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,Higgsfield,160,Plus,59,30,1200,7.8667,4,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,Higgsfield,30,Plus,59,30,1200,1.475,0.75,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,Higgsfield,280,Plus,59,30,1200,13.7667,7,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,ImagineArt,531,Ultimate,55,,16000,1.8253,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,ImagineArt,1179,Ultimate,55,,16000,4.0528,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,ImagineArt,2677,Ultimate,55,,16000,9.2022,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,ImagineArt,5602,Ultimate,55,,16000,19.2569,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,Krea,761,Pro,42,,20000,1.5981,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,Krea,1712,Pro,42,,20000,3.5952,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,Krea,4212,Pro,42,,20000,8.8452,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,Krea,6768,Pro,42,,20000,14.2128,,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,480p,Runway,200,Pro,35,28,2250,3.1111,2.4889,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,720p,Runway,300,Pro,35,28,2250,4.6667,3.7333,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,1080p,Runway,680,Pro,35,28,2250,10.5778,8.4622,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Seedance 2.5,ByteDance,video,10-second clip,4K,Runway,1100,Pro,35,28,2250,17.1111,13.6889,https://thespinozajournal.com/ai-price-index/seedance-2-5,2026-12
+Gemini Omni Flash,Google,video,10-second clip,720p,Figma Weave,80,$45 plan,45,,4000,0.9,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,1080p,Figma Weave,110,$45 plan,45,,4000,1.2375,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,4K,Figma Weave,230,$45 plan,45,,4000,2.5875,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,720p,Higgsfield,22.5,Plus,59,30,1200,1.1062,0.5625,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,1080p,Higgsfield,32.5,Plus,59,30,1200,1.5979,0.8125,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,4K,Higgsfield,67.5,Plus,59,30,1200,3.3187,1.6875,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,720p,ImagineArt,499,Ultimate,55,,16000,1.7153,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,1080p,ImagineArt,739,Ultimate,55,,16000,2.5403,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,4K,ImagineArt,1479,Ultimate,55,,16000,5.0841,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,480p,ImagineArt,169,Ultimate,55,,16000,0.5809,,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,720p,Runway,100,Pro,35,28,2250,1.5556,1.2444,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,1080p,Runway,150,Pro,35,28,2250,2.3333,1.8667,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Gemini Omni Flash,Google,video,10-second clip,4K,Runway,300,Pro,35,28,2250,4.6667,3.7333,https://thespinozajournal.com/ai-price-index/gemini-omni-flash,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,720p,Figma Weave,140,$45 plan,45,,4000,1.575,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,1080p,Figma Weave,240,$45 plan,45,,4000,2.7,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,720p,Higgsfield,60,Plus,59,30,1200,2.95,1.5,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,1080p,Higgsfield,80,Plus,59,30,1200,3.9333,2,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,720p,ImagineArt,1020,Ultimate,55,,16000,3.5063,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,1080p,ImagineArt,1740,Ultimate,55,,16000,5.9813,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,720p,Krea,1259,Pro,42,,20000,2.6439,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,1080p,Krea,2148,Pro,42,,20000,4.5108,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,720p,OpenArt,1200,Starter,14,,4000,4.2,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+Flux 3 Video,Black Forest Labs,video,10-second clip,1080p,OpenArt,2000,Starter,14,,4000,7,,https://thespinozajournal.com/ai-price-index/flux-3-video,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,480p,Figma Weave,40,$45 plan,45,,4000,0.45,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,768p,Figma Weave,70,$45 plan,45,,4000,0.7875,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,480p,Higgsfield,15,Plus,59,30,1200,0.7375,0.375,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,768p,Higgsfield,25,Plus,59,30,1200,1.2292,0.625,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,480p,Krea,260,Pro,42,,20000,0.546,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,768p,Krea,415,Pro,42,,20000,0.8715,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,1080p,Krea,830,Pro,42,,20000,1.743,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,480p,OpenArt,250,Starter,14,,4000,0.875,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+MiniMax H3 Max,MiniMax,video,10-second clip,768p,OpenArt,400,Starter,14,,4000,1.4,,https://thespinozajournal.com/ai-price-index/minimax-h3-max,2026-12
+Nano Banana 2.1,Google,image,image,1K,Figma Weave,7,$45 plan,45,,4000,0.0788,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,2K,Figma Weave,10,$45 plan,45,,4000,0.1125,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,4K,Figma Weave,13,$45 plan,45,,4000,0.1462,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,2K,Higgsfield,2,Plus,59,30,1200,0.0983,0.05,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,1K,Higgsfield,1.5,Plus,59,30,1200,0.0737,0.0375,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,4K,Higgsfield,3,Plus,59,30,1200,0.1475,0.075,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,1K,ImagineArt,27,Ultimate,55,,16000,0.0928,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,2K,ImagineArt,40,Ultimate,55,,16000,0.1375,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,4K,ImagineArt,54,Ultimate,55,,16000,0.1856,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,1K,OpenArt,25,Starter,14,,4000,0.0875,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,2K,OpenArt,35,Starter,14,,4000,0.1225,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,4K,OpenArt,73,Starter,14,,4000,0.2555,,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,1K,Runway,4,Pro,35,28,2250,0.0622,0.0498,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,2K,Runway,6,Pro,35,28,2250,0.0933,0.0747,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+Nano Banana 2.1,Google,image,image,4K,Runway,12,Pro,35,28,2250,0.1867,0.1493,https://thespinozajournal.com/ai-price-index/nano-banana-2-1,2026-12
+GPT Image 2.5,OpenAI,image,image,Low,Figma Weave,1,$45 plan,45,,4000,0.0112,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,High,Figma Weave,8,$45 plan,45,,4000,0.09,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,Medium,Figma Weave,2,$45 plan,45,,4000,0.0225,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,Low,Higgsfield,1,Plus,59,30,1200,0.0492,0.025,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,Medium,Higgsfield,1.5,Plus,59,30,1200,0.0737,0.0375,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,High,Higgsfield,3,Plus,59,30,1200,0.1475,0.075,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,Low,OpenArt,5,Starter,14,,4000,0.0175,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,Medium,OpenArt,10,Starter,14,,4000,0.035,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+GPT Image 2.5,OpenAI,image,image,High,OpenArt,30,Starter,14,,4000,0.105,,https://thespinozajournal.com/ai-price-index/gpt-image-2-5,2026-12
+Seedream 5.5,ByteDance,image,image,2K,Higgsfield,3.5,Plus,59,30,1200,0.1721,0.0875,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,1K,ImagineArt,20,Ultimate,55,,16000,0.0688,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,2K,ImagineArt,40,Ultimate,55,,16000,0.1375,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,2K,Krea,67,Pro,42,,20000,0.1407,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,1K,Krea,67,Pro,42,,20000,0.1407,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,1K,OpenArt,12,Starter,14,,4000,0.042,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,2K,OpenArt,32,Starter,14,,4000,0.112,,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,1K,Runway,2,Pro,35,28,2250,0.0311,0.0249,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Seedream 5.5,ByteDance,image,image,2K,Runway,4,Pro,35,28,2250,0.0622,0.0498,https://thespinozajournal.com/ai-price-index/seedream-5-5,2026-12
+Flux 3,Black Forest Labs,image,image,1K,Figma Weave,4,$45 plan,45,,4000,0.045,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,2K,Figma Weave,15,$45 plan,45,,4000,0.1687,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,4K,Figma Weave,33,$45 plan,45,,4000,0.3712,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,1K,Higgsfield,2,Plus,59,30,1200,0.0983,0.05,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,2K,Higgsfield,3,Plus,59,30,1200,0.1475,0.075,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,4K,Higgsfield,19,Plus,59,30,1200,0.9342,0.475,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,1K,Krea,36,Pro,42,,20000,0.0756,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,2K,Krea,75,Pro,42,,20000,0.1575,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,4K,Krea,450,Pro,42,,20000,0.945,,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,1K,Runway,7,Pro,35,28,2250,0.1089,0.0871,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,2K,Runway,14,Pro,35,28,2250,0.2178,0.1742,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Flux 3,Black Forest Labs,image,image,4K,Runway,81,Pro,35,28,2250,1.26,1.008,https://thespinozajournal.com/ai-price-index/flux-3,2026-12
+Ideogram 4.5,Ideogram,image,image,Low,Figma Weave,3,$45 plan,45,,4000,0.0338,,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,Medium,Figma Weave,5,$45 plan,45,,4000,0.0562,,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,High,Figma Weave,18,$45 plan,45,,4000,0.2025,,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,Medium,Higgsfield,2,Plus,59,30,1200,0.0983,0.05,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,High,Higgsfield,6.25,Plus,59,30,1200,0.3073,0.1563,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,Low,Higgsfield,1,Plus,59,30,1200,0.0492,0.025,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,Medium,Krea,45,Pro,42,,20000,0.0945,,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
+Ideogram 4.5,Ideogram,image,image,High,Krea,163,Pro,42,,20000,0.3423,,https://thespinozajournal.com/ai-price-index/ideogram-4-5,2026-12
